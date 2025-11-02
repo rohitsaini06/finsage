@@ -1,0 +1,33 @@
+# FastAPI - use version compatible with newer pydantic
+fastapi>=0.110.0
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+# LM Studio - using OpenAI-compatible API via openai package
+openai>=1.0.0
+# lmstudio  # Optional: can use native SDK, but OpenAI-compatible API is simpler
+# pathway - Optional: Install from source or use latest if available
+# pathway==0.5.16  # Version not available on PyPI
+# SQLAlchemy - use newer version with Python 3.13 support
+# 2.0.23 doesn't support Python 3.13, need 2.0.36+ (or latest)
+sqlalchemy>=2.0.36
+# PostgreSQL adapter - using psycopg2-binary 2.9.11+ which has Python 3.13 wheels
+# Note: 2.9.9 doesn't have Python 3.13 wheels, but 2.9.11+ does
+psycopg2-binary>=2.9.11
+# Alembic - use newer version compatible with newer SQLAlchemy
+alembic>=1.13.0
+# Pydantic - use latest version with Python 3.13 support and pre-built wheels
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+python-dotenv==1.0.0
+websockets==12.0
+aiofiles==23.2.1
+pypdf2==3.0.1
+pypdf
+# NumPy and Pandas - flexible versions for Python 3.13 compatibility
+# Install these separately if pip has issues: pip install numpy pandas
+numpy
+pandas
+openpyxl==3.1.2
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
